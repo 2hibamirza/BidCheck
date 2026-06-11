@@ -144,18 +144,27 @@ details .hint{margin-top:8px}
     <h1>Bid<em>Check</em></h1>
     <span class="tag">Live-auction makeup valuation</span>
   </div>
-  <p class="lede">Paste a product from a TikTok Live auction and get a <strong>sold-market valuation report</strong>: real eBay and Mercari comps, a max-bid ceiling, counterfeit risk, and resale ROI — powered by Claude with live web search. Conservative by design.</p>
+  <p class="lede">Paste a product from a TikTok Live auction and get a <strong>sold-market valuation report</strong>: real eBay and Mercari comps, a max-bid ceiling, counterfeit risk, and resale ROI — powered by AI with live web search. <strong>100% free</strong> with a Gemini key, or maximum accuracy with Claude. Conservative by design.</p>
 </header>
 
 <!-- ============ API KEY ============ -->
 <section class="panel" id="key-panel">
   <span class="eyebrow">Step 1</span>
-  <h2>Your Anthropic API key</h2>
-  <p class="sub">Calls go directly from your browser to the Anthropic API. Your key never touches any other server — this page has no backend.</p>
-  <div class="field">
-    <label for="apikey">API key</label>
-    <input type="password" id="apikey" placeholder="sk-ant-..." autocomplete="off">
-    <p class="hint">Get one at console.anthropic.com → API Keys. Each report costs a few cents (web search included).</p>
+  <h2>Choose your engine</h2>
+  <p class="sub">Calls go directly from your browser to the AI provider. Your key never touches any other server — this page has no backend.</p>
+  <div class="row">
+    <div class="field">
+      <label for="provider">Engine</label>
+      <select id="provider">
+        <option value="gemini">Gemini — 100% free, no credit card</option>
+        <option value="claude">Claude — premium accuracy, a few cents per report</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="apikey">API key</label>
+      <input type="password" id="apikey" placeholder="AIza..." autocomplete="off">
+      <p class="hint" id="key-hint"></p>
+    </div>
   </div>
   <label class="check"><input type="checkbox" id="remember"> Remember key on this device (stored in your browser only)</label>
 </section>
